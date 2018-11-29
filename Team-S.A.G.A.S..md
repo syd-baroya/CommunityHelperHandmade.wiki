@@ -12,3 +12,6 @@ For development and testing, we are using the Android Virtual Device manager. Va
 Our continuous integration solution is Travis CI. Our automatic builds can be found here: https://travis-ci.com/syd-baroya/CommunityHelperHandmade
 
 The .travis.yml file that powers this can found here: https://github.com/syd-baroya/CommunityHelperHandmade/blob/master/.travis.yml
+
+## Firebase
+Our cloud functionality is provided through Firebase. The Firebase plugin must be added to the build.gradle file, see above file. Our console can be found here, provide you are authorized: https://console.firebase.google.com/u/0/project/handmade-17b08/overview
