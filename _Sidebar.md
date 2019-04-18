@@ -2,7 +2,7 @@
 
  [Introduction](Introduction)	
 
- [Setting up Your Development Environment](Setting up Your Development Environment)	
+ [Setting up Your Development Environment](Setting-up-Development-Environment)	
 
 # Policies
 	
