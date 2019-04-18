@@ -12,5 +12,5 @@ Amazon Handmade Community Leader Application collects and uses your personal inf
 Amazon Handmade Community Leader Application will not share or distribute the information collected with third parties. 
 
 ## Questions, Comments, Concerns
-You may opt out of sharing personal information with the app, but this will prevent the app from functioning in the way it was intended. You are unable to opt out of automatically collected data. If you have any extra questions, please contact us through the app.
+You may opt out of sharing personal information with the app, but this will prevent the app from functioning in the way it was intended. You are unable to opt out of automatically collected data. If you have any extra questions, please contact us through the Application.
 
