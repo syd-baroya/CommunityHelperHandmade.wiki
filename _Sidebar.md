@@ -6,11 +6,9 @@
 
 # Policies
 	
- [Interfaces](Interfaces)	
+ [EULA](End-Users-License-Agreement-(EULA))	
 
- [XML specification](XML-specification)	
-
- [Test_create tool](Test_create-tool)	
+ [Privacy Policy](Privacy-policy)	
 
 # Testing and Test Frameworks	
 
