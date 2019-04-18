@@ -10,15 +10,10 @@
 
  [Privacy Policy](Privacy-policy)	
 
-# Testing and Test Frameworks	
+# Testing	
 
- [Local test](Local-test)	
+ [Test Frameworks](Test-frameworks)	
 
- [Remote test](Remote-test)	
+ [Running the Tests](Running-the-tests)	
 
- [Pooling tests](Pooling-tests)	
-
- [Sample rate](Sample-rate)	
-
-
-  
+ [Continuous Integration](Continuous-integration)	
