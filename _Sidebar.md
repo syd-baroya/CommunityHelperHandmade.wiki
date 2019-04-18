@@ -8,7 +8,9 @@
 	
  [EULA](End-Users-License-Agreement-(EULA))	
 
- [Privacy Policy](Privacy-policy)	
+ [Privacy Policy](Privacy-policy)
+
+ [Open Source Licenses](Open-source-licenses)	
 
 # Testing	
 
